@@ -1,0 +1,6 @@
+{
+  "name": "MediCare+",
+  "description": "Your Health, Our Priority — Modern online pharmacy and healthcare essentials demo storefront.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
