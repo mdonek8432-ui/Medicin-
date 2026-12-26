@@ -1,6 +1,12 @@
 import { Category, Product } from '../types';
+import heroPharmacyCareImg from '../assets/images/hero_pharmacy_care_1798264805003.jpg';
+import prodParacetamolBoxImg from '../assets/images/prod_paracetamol_box_1798264805219.jpg';
+import prodVitaminCBottleImg from '../assets/images/prod_vitamin_c_bottle_1798264805958.jpg';
+import prodBpMonitorImg from '../assets/images/prod_bp_monitor_1798264806011.jpg';
+import prodHandSanitizerImg from '../assets/images/prod_hand_sanitizer_1798264807277.jpg';
+import prodFirstAidKitImg from '../assets/images/prod_first_aid_kit_1798264806745.jpg';
 
-export const HERO_IMAGE_URL = '/src/assets/images/hero_pharmacy_care_1798264805003.jpg';
+export const HERO_IMAGE_URL = heroPharmacyCareImg;
 
 export const CATEGORIES: Category[] = [
   {
@@ -106,7 +112,7 @@ export const PRODUCTS: Product[] = [
       'Demo catalog entry representing a standard blister-pack OTC tablet carton. Placeholder information only.',
     packSize: 'Demo Pack · 20 Tablets',
     sku: 'MC-OTC-001',
-    imageUrl: '/src/assets/images/prod_paracetamol_box_1798264805219.jpg',
+    imageUrl: prodParacetamolBoxImg,
     visualVariant: 'photo',
     description: [
       'This is a clearly labeled demonstration product entry for the MediCare+ online pharmacy showcase. No real medicine is sold through this interface.',
@@ -150,7 +156,7 @@ export const PRODUCTS: Product[] = [
       'Demo amber-bottle vitamin supplement entry for storefront presentation. Placeholder details only.',
     packSize: 'Demo Bottle · 60 Tablets',
     sku: 'MC-VIT-002',
-    imageUrl: '/src/assets/images/prod_vitamin_c_bottle_1798264805958.jpg',
+    imageUrl: prodVitaminCBottleImg,
     visualVariant: 'photo',
     description: [
       'Demonstration listing showcasing amber glass supplement packaging within the MediCare+ Vitamins & Supplements category.',
@@ -237,7 +243,7 @@ export const PRODUCTS: Product[] = [
       'Automatic upper-arm digital monitor demo listing with soft fabric cuff and clear LCD readout.',
     packSize: 'Monitor + Standard Cuff',
     sku: 'MC-EQP-004',
-    imageUrl: '/src/assets/images/prod_bp_monitor_1798264806011.jpg',
+    imageUrl: prodBpMonitorImg,
     visualVariant: 'photo',
     description: [
       'Flagship medical equipment demonstration listing showing studio hardware photography and structured product specs.',
@@ -281,7 +287,7 @@ export const PRODUCTS: Product[] = [
       'Frosted glass pump-bottle hand hygiene gel demo product for everyday home and desk setups.',
     packSize: 'Demo Pump · 250ml',
     sku: 'MC-PER-005',
-    imageUrl: '/src/assets/images/prod_hand_sanitizer_1798264807277.jpg',
+    imageUrl: prodHandSanitizerImg,
     visualVariant: 'photo',
     description: [
       'Personal care showcase item displaying minimalist frosted dispenser packaging photographed in studio daylight.',
@@ -325,7 +331,7 @@ export const PRODUCTS: Product[] = [
       'Structured medical-green zippered travel pouch demo kit with organized compartments for home basics.',
     packSize: 'Demo Kit · 45 Pieces',
     sku: 'MC-AID-006',
-    imageUrl: '/src/assets/images/prod_first_aid_kit_1798264806745.jpg',
+    imageUrl: prodFirstAidKitImg,
     visualVariant: 'photo',
     description: [
       'Demonstrates bundled care kits in the MediCare+ First Aid department with clean multi-item studio presentation.',
